@@ -3,3 +3,90 @@
     margin: 0;
     box-sizing: border-box;
 }
+.nav-h1{
+    font-size: 70px;
+    color: #28514F;
+    font-weight: 800;
+}
+
+nav{
+    color: #28514F;
+    padding: 50px;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+    gap: 400px;
+}
+.nav-div{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.nav-div>p>a{
+    font-size: 20px;
+    text-decoration: none;
+    color: #28514F;
+}
+.nav-div>p:hover{
+width: auto;
+padding-left: 7px;
+padding-right: 7px;
+padding-top: 5px;
+padding-bottom: 5px;
+border-radius: 40px;
+height: auto;
+background-color: #93999d;
+}
+
+.header-section>h1{
+    color: #28514F;
+    font-size: 45px;
+}
+.header-section>p{
+    color: #65727B;
+    font-size: 18px;
+    
+}
+
+.header-section{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 150px;
+    text-align: center;
+}
+
+.header-section>img{
+    width: 800px;
+    height: 1000px;
+    margin-left: 325px;
+    margin-top: 50px;
+}
+
+.h-div>button{
+display: flex;
+gap: 5px;
+width: 126px;
+padding: 15px;
+border-radius: 30px;
+border: none;
+
+
+}
+.h-div{
+    display: flex;
+    margin-left: 620px;
+    gap: 40px;
+}
+
+.btn-b{
+
+    background-color: #65727B;
+}
+
+.btn-a{
+    background-color: #28514F;
+}
